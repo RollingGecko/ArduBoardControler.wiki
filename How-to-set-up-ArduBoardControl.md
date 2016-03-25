@@ -28,7 +28,7 @@ You also need to install the following libraries:
 
 * [VescUartControl](https://github.com/RollingGecko/VescUartControl/archive/master.zip)
 * [nRF24L01 library](https://github.com/TMRh20/RF24/archive/master.zip)
-* [Adaruit NeoPixel Library]((https://travis-ci.org/adafruit/Adafruit_NeoPixel.svg?branch=master)](https://travis-ci.org/adafruit/Adafruit_NeoPixel)
+* [Adaruit NeoPixel Library](https://travis-ci.org/adafruit/Adafruit_NeoPixel.svg?branch=master)](https://travis-ci.org/adafruit/Adafruit_NeoPixel)
 
 Download the libraries and copy them to your related library folder: (e.g. \..\Arduino\libraries)
 
