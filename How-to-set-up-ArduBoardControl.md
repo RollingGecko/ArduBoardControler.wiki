@@ -37,4 +37,13 @@ Download the libraries and copy them to your related library folder: (e.g. \..\A
 You will find the pin settings in the RX [Config.h](https://github.com/RollingGecko/ArduBoardControler/blob/master/ArduBoardControler_Rx/Config.h) file.
 ##For TX
 You will find the pin settings in the TX [Config.h](https://github.com/RollingGecko/ArduBoardControler/blob/master/ArduBoardControler_TX/Config.h) file.
+#Setup the VESC
+The VESC already includes all relevant changes needed to run ArduBoardControler with FW 2.10 or higher. Just configure with the BLDC-tool: 
 
+    App Configuration > General > App to use UART
+
+Nunchuk app will then be automatically used. 
+
+Fine adjustment to the Nunchuck-app can be done in 
+
+    App Configuration > Nunchuk.
