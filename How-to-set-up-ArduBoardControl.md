@@ -1,0 +1,40 @@
+On this site I want to show you how to set up ArduBoardControl.
+
+#Bill of material
+
+What do I need to set up the ArduBoardControl?
+
+##TX (Sending site / Remote)
+* Arduino Nano 328P
+* nRF24L01
+* LED WS2811 4x
+* A device like the Nunchuk with
+  * 2 Potis to use as a joystick
+  * 2 buttons
+  * a case
+* some wires
+* patience
+
+##RX (Receiver site)
+* Arduino Nano 328P
+* nRF24L01
+* 6 pin JST plug
+
+#Preparation
+##Arduino IDE
+You need to install the [Arduino IDE](https://www.arduino.cc/en/Main/Software) to compile and upload the firmware to the Arduino.
+##Libraries
+You also need to install the following libraries: 
+
+* [VescUartControl](https://github.com/RollingGecko/VescUartControl/archive/master.zip)
+* [nRF24L01 library](https://github.com/TMRh20/RF24/archive/master.zip)
+* [Adaruit NeoPixel Library]((https://travis-ci.org/adafruit/Adafruit_NeoPixel.svg?branch=master)](https://travis-ci.org/adafruit/Adafruit_NeoPixel)
+
+Download the libraries and copy them to your related library folder: (e.g. \..\Arduino\libraries)
+
+#Pin settings
+##For RX
+You will find the pin settings in the RX [Config.h](https://github.com/RollingGecko/ArduBoardControler/blob/master/ArduBoardControler_Rx/Config.h) file.
+##For TX
+You will find the pin settings in the TX [Config.h](https://github.com/RollingGecko/ArduBoardControler/blob/master/ArduBoardControler_TX/Config.h) file.
+
