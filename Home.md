@@ -23,4 +23,6 @@ https://github.com/RollingGecko/bldc.git
 * All measured values from VESC like input voltage, current etc. is send to remote
 * TX is master and RX slave: Sending direction  nRF24 from TX to RX. Feedback only over acknowledgement message
 
+#Forum
+For discussions etc. refer to the [forum](https://endless-sphere.com/forums/viewtopic.php?f=35&t=73812).
 
