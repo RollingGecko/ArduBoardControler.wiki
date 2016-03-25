@@ -10,5 +10,7 @@ Please use the [issue tracking](https://github.com/RollingGecko/ArduBoardControl
 #Releases
 [Release list](https://github.com/RollingGecko/ArduBoardControler/wiki/Release-list)
 
+**Supporters are welcome. There is a lot to be done.**
+
 
 
