@@ -6,4 +6,8 @@
 #Bug report
 Please use the [issue tracking](https://github.com/RollingGecko/ArduBoardControler/issues)
 
+#Releases
+[Release list](https://github.com/RollingGecko/ArduBoardControler/wiki/Release-list)
+
+
 
