@@ -2,6 +2,9 @@ Welcome to the ArduBoardControler wiki!
 
 On the following sites I want to give you all information needed to equip you VESC bldc Controller with the ArduBoardControler.
 
+![](https://raw.githubusercontent.com/RollingGecko/ArduBoardControler/gh-pages/images/Pictures/ReadyTX.jpg)
+
+
 #But what is the ArduBoardControler?
 
 Arduino based remote for VESC with nRF24
