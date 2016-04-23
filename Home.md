@@ -27,3 +27,6 @@ The the needed changes in the firmware of the VESC were merged so that the UART 
 #Forum
 For discussions etc. refer to the [forum](https://endless-sphere.com/forums/viewtopic.php?f=35&t=73812).
 
+#Facebook
+
+You can follow my activities also on facebook [Berlin Custom Boards](https://www.facebook.com/berlincustomboards). If  you like this project I would be happy if you would give me there a like. 
