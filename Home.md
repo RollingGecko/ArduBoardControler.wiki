@@ -11,16 +11,14 @@ Arduino based remote for VESC with nRF24
 
 Library https://github.com/RollingGecko/VescUartControl required
 
-To the VESC is a message send with joystick information and buttons pressed. VESC handels the message like a message needed for the nunchuk app. For deltails to the nunchuk app on the vesc please refer to:
+To the VESC is a message send with joystick information and buttons pressed. VESC handels the message like a message needed for the nunchuk app. For details to the nunchuk app on the vesc please refer to:
 
 http://vedder.se/2015/01/vesc-open-source-esc/
 
-The firmware of the VESC must be adapted, so that the UART message can be handled. Pull request is following soon. So far use please my fork:
-
-https://github.com/RollingGecko/bldc.git
+The the needed changes in the firmware of the VESC were merged so that the UART message can be handled. Please update your firmware.
 
 #Specification
-* Remote to VESC over nRF24 Radio
+* Remote to VESC over nRF24l01 Radio
 * Reading of X/Y joystick positions and 2 buttons and transmit to vesc
 * Vesc is connected over UART to remote Ardunio nano
 * All measured values from VESC like input voltage, current etc. is send to remote
