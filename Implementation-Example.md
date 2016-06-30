@@ -12,6 +12,10 @@ Based on a Nunchuk and a Arduino nano. Beside that 4 2812 LED for state indicati
 
 ...planed
 
+###Implementation in an 3d-printed case
+
+https://www.radicalcreation.com/forums/viewtopic.php?f=6&t=35
+
 ###Own ideas
 
 Send me the pictures of your implementation. Maybe in a self designed case?
