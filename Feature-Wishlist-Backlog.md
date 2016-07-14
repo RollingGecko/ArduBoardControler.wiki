@@ -3,9 +3,9 @@ I want to list up here the features I want to implement in the order planned:
 * Load specific Lipo status 
  *requirement must be checked; with normal loads the indication seams to be sufficient
 * Port to Adafruite feather 
-* Implement OLED
+* ~~Implement OLED~~
 * Implement SD-card for telemetry
-* Show main telemetry data in different relevant views
+* ~~Show main telemetry data in different relevant views~~
 * define and implement menu
 * Optimization of Remote connection when multiple Remotes come together
   * Checksum etc
