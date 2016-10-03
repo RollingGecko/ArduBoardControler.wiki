@@ -56,4 +56,8 @@ Most important is to add a 10 µF Capacitor (Tantal) between GND and 3,3V becaus
 
 ##OLED
 The OLED was a subject that caused me a lot of problems. I bought a couple of them from ebay till I found one that I was able to work with.
-I 
+I was successfully with an SPI OLED like this: 
+![](https://github.com/RollingGecko/ArduBoardControler/blob/gh-pages/images/Pictures/OLED.jpg)
+It is a .96' with 128x64 pixels and a SSD1306 chipset.
+Please check out a bit by yourself around the U8glib and the supported displays [Supported devices](https://github.com/RollingGecko/ArduBoardControler/blob/gh-pages/images/Pictures/OLED.jpg)
+And feel free to share your experience with us.
