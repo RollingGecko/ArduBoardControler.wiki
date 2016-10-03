@@ -47,3 +47,13 @@ Nunchuk app will then be automatically used.
 Fine adjustment to the Nunchuck-app can be done in 
 
     App Configuration > Nunchuk.
+
+#Hints
+##nRF24L01
+Please check also this page with usefull tips: http://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo
+
+Most important is to add a 10 µF Capacitor (Tantal) between GND and 3,3V because the voltage regulator on the Arduino nano is a bit weak.
+
+##OLED
+The OLED was a subject that caused me a lot of problems. I bought a couple of them from ebay till I found one that I was able to work with.
+I 
