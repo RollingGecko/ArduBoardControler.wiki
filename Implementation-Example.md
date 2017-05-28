@@ -1,3 +1,7 @@
+###A cool project on esk8.builders
+
+https://www.electric-skateboard.builders/t/ultimate-vesc-controller-with-oled/21922/77
+
 ###Implementation in a Wii Nunchuk controller with 4 RGB indicators
 
 Based on a Nunchuk and a Arduino nano. Beside that 4 2812 LED for state indication and alert vibrator are implemented. Joystick and buttons are from the original nunchuck.
