@@ -6,7 +6,7 @@ https://www.electric-skateboard.builders/t/ultimate-vesc-controller-with-oled/21
 
 Based on a Nunchuk and a Arduino nano. Beside that 4 2812 LED for state indication and alert vibrator are implemented. Joystick and buttons are from the original nunchuck.
 
-![](https://raw.githubusercontent.com/RollingGecko/ArduBoardControler/gh-pages/images/Pictures/ReadyTX.jpg)
+![](https://raw.githubusercontent.com/RollingGecko/ArduBoardControler/gh-pages/images/Pictures/ArduBoardControl.jpg)
 
 ![](https://raw.githubusercontent.com/RollingGecko/ArduBoardControler/gh-pages/images/Pictures/TXinside1.jpg)
 
